@@ -1,0 +1,8 @@
+<h1>Kitten Details: </h1>
+Name: <%= @kitten.name %>
+Age: <%= @kitten.age %>
+Cuteness Rating: <%= @kitten.cuteness %>
+Softness Rating: <%= @kitten.softness %>
+<%= button_to "Delete", kitten_path(@kitten), method: :delete%>
+<%= button_to "Edit", edit_kitten_path(@kitten), method: :get %>
+<%= link_to "back", kittens_path %>

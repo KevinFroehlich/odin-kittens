@@ -1,0 +1,4 @@
+<h1>Kitten Edit Form: </h1>
+<%= render "form", kitten: @kitten %>
+<%= button_to "Delete", kitten_path(@kitten), method: :delete%>
+<%= link_to "Cancel", kittens_path %>

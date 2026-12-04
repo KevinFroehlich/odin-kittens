@@ -1,0 +1,7 @@
+<%= link_to "Create new Kitten", new_kitten_path %>
+<h1>All Kittens:</h1>
+<% @kittens.each do |kitten| %>
+<%= link_to "Name: #{kitten.name}", kitten_path(kitten)%>
+<%= button_to "Delete", kitten_path(kitten), method: :delete%>
+<%= button_to "Edit", edit_kitten_path(kitten), method: :get %><br>
+<% end %>

@@ -7,3 +7,7 @@
 #   ["Action", "Comedy", "Drama", "Horror"].each do |genre_name|
 #     MovieGenre.find_or_create_by!(name: genre_name)
 #   end
+names = [ "Bumbum", "Doodoo", "Samson", "Spike", "Lala", "Fufa" ]
+(names.length).times do
+  Kitten.create(name: names.shift, age: rand(1..15), cuteness: rand(1..10), softness: rand(1..10))
+end
